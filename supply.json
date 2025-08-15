@@ -1,0 +1,10 @@
+{
+  "symbol": "MEOW",
+  "chain": "solana",
+  "mint": "34is6Gnr47FjLFRTpouTE3TSZHzMXddCeX1VMHp3wSER",
+  "decimals": 3,
+  "total_supply": 34000000000,
+  "circulating_supply": 33997393667.663,
+  "last_updated": "2025-08-15T00:00:00Z",
+  "source": "meow.istanbul"
+}
